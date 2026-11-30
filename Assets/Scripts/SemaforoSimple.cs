@@ -31,19 +31,19 @@ public class SemaforoSimple : MonoBehaviour
         //Luz Verde
         contador += Time.deltaTime;
         if (contador >= timeInRed && redlight.activeSelf == true) {
-            EncenderLuces(false, true, false);
+            EncenderLuces(true, false, false);
             contador = 0.0f;
         }
         //Luz Naranja
         if (contador >= timeInGreen && greenlight.activeSelf == true)
         {
-            EncenderLuces(false, false, true);
+            EncenderLuces(false, true, false );
             contador = 0.0f;
         }
         //Luz Roja
         if (contador >= timeInOrange && orangelight.activeSelf == true)
         {
-            EncenderLuces (true, false, false);
+            EncenderLuces (false, false, true);
             contador = 0.0f;
         }
 
