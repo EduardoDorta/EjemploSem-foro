@@ -6,6 +6,7 @@ public class CreadorObjetos : MonoBehaviour
     [SerializeField]
     GameObject prefabReference;
     GameObject pelotaActual;
+    
     void Start()
     {
         pelotaActual = CrearPelota(Vector3.zero);
@@ -15,6 +16,8 @@ public class CreadorObjetos : MonoBehaviour
     GameObject CrearPelota(Vector3 position)
     {
       GameObject pelotaTemp = Instantiate(prefabReference,position, Quaternion.identity);
+        LeanTween.scale(pelotaTemp = Vector3.zero, 0.0f);
+    LeanTween: scale(pelotaTemp = Vector3.one, 0.25f.setEaseInElastic);
 
 
         return pelotaTemp;
